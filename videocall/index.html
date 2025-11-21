@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Video Call App</title>
+  </head>
+  <body>
+    <h3>Video Call with Azure Communication Services</h3>
+    <input id="user-access-token" placeholder="User access token" size="70" />
+    <button id="initialize-call-agent">Initialize Call Agent</button
+    ><br /><br />
+
+    <input
+      id="callee-acs-user-id"
+      placeholder="Enter callee ACS user id"
+      size="70"
+    />
+    <button id="start-call-button" disabled>Start Call</button>
+    <button id="hangup-call-button" disabled>Hang up Call</button>
+    <button id="accept-call-button" disabled>Accept Call</button><br /><br />
+
+    <div id="connectedLabel" hidden style="color: green">
+      Call is connected!
+    </div>
+    <div id="remoteVideosGallery" hidden>Remote video:</div>
+    <div id="localVideoContainer" hidden>Local video:</div>
+
+    <script src="/videocall/index.js"></script>
+  </body>
+</html>
